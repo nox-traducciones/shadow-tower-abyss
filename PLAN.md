@@ -81,6 +81,7 @@ Obligatorio: sin él, `loc.py prepare` no arma lotes.
 
 ### Fase 7. Prueba en el juego
 
+- [x] Prueba de la 0.9.1: [#18](https://github.com/nox-traducciones/shadow-tower-abyss/issues/18).
 - [ ] Jugar con la traducción completa y anotar cortes, cajas que se pasan, glifos que faltan y texto que quedó sin traducir.
 
 ### Fase 8. Entrega
