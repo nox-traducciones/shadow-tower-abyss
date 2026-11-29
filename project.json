@@ -32,10 +32,5 @@
       "primary": true
     }
   ],
-  "igdb": 9503,
-  "art": {
-    "cover": "art/cover.jpg",
-    "wide": "art/wide.jpg",
-    "fill": "#2c271c"
-  }
+  "igdb": 9503
 }
