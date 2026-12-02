@@ -2,25 +2,33 @@
   "title": "Shadow Tower Abyss",
   "platform": "PS2",
   "platform_long": "PlayStation 2",
-  "game_version": "Japonesa (SLPS-25217)",
+  "game_version": "JPN (SLPS-25217)",
   "translated_from": "Japonés",
-  "untranslated": "",
+  "untranslated": [],
   "owner": "FromSoftware",
   "tagline": "Un RPG de terror en primera persona, secuela de Shadow Tower, que solo salió en Japón.",
-  "requirements": "Necesitas tu propia copia de Shadow Tower Abyss para PlayStation 2, versión japonesa (SLPS-25217), en una imagen .iso.",
+  "requirements": [
+    "Copia propia de Shadow Tower Abyss para PS2, versión JPN (`SLPS-25217`).",
+    "Imagen en formato `.iso`."
+  ],
   "install": [
     {
       "system": "Windows",
       "steps": [
-        "Descarga el .zip de la [última versión](https://github.com/nox-traducciones/shadow-tower-abyss/releases/latest) y descomprímelo.",
-        "Abre **Instalar Shadow Tower Abyss en español.exe**, arrastra tu .iso a la ventana y presiona Enter. Si Windows avisa que protegió tu equipo, elige **Más información** y **Ejecutar de todas formas** (el programa no está firmado).",
-        "Al lado de tu copia aparece otra, traducida: «Shadow Tower Abyss (Español).iso». Ábrela en PCSX2. La original no se toca."
+        "Descarga y descomprime el `.zip` de la [última versión](https://github.com/nox-traducciones/shadow-tower-abyss/releases/latest).",
+        "Abre **Instalar Shadow Tower Abyss en español.exe**, arrastra tu `.iso` a la ventana y pulsa **Enter**.",
+        "Abre el archivo generado `Shadow Tower Abyss (Español).iso` en PCSX2 o en tu consola."
+      ],
+      "notes": [
+        "Tu `.iso` original no se modifica.",
+        "Si Windows muestra un aviso de seguridad, elige **Más información** > **Ejecutar de todas formas** (el instalador no está firmado)."
       ]
     },
     {
       "system": "Linux o macOS",
       "steps": [
-        "Descarga el .zip de la [última versión](https://github.com/nox-traducciones/shadow-tower-abyss/releases/latest), descomprímelo y, en su carpeta, con tu ISO al lado:"
+        "Descarga y descomprime el `.zip` de la [última versión](https://github.com/nox-traducciones/shadow-tower-abyss/releases/latest).",
+        "Coloca tu `.iso` en la misma carpeta y ejecuta:"
       ],
       "code": "xdelta3 -d -s \"Shadow Tower Abyss.iso\" shadow-tower-abyss-esp-*.xdelta \"Shadow Tower Abyss (Español).iso\""
     }
